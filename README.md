@@ -118,7 +118,6 @@ RetailNow-GenAI-Sales-Case-Study/
 ├── Retail_Case_Study_using_GenAI.pptx
 ├── Gen_Al_Case_Study_Retail_Sales_Dashboard.png
 ├── Gen_Al_Case_Study_Retail_Sales_Prompt.jpg
-├── Gen_Al_Case_Study_Retail_Sales.mp4
 └── Gen_AI_Case_Study_Dataset's_Detailed_Error.png
 
 ```
